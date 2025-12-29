@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+mlflow
+streamlit
+langgraph
+langchain
+langchain-core
+langchain-openai
+langchain-google-genai
+plotly
+matplotlib
+seaborn
+python-dotenv
+umap-learn
+faker

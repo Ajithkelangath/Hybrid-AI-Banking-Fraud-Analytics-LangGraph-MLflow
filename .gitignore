@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project specific
+data/*.csv
+!data/.gitkeep
+mlruns/
+models/
+plots/*.png
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
